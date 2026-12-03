@@ -1,0 +1,5 @@
+{
+  "name": "claude-noel-theme",
+  "owner": { "name": "hunguyen18" },
+  "plugins": [{ "name": "noel", "source": "./" }]
+}

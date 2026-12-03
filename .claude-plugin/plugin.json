@@ -1,0 +1,6 @@
+{
+  "name": "noel",
+  "version": "0.1.0",
+  "description": "Theme đêm Giáng sinh: đỏ + xanh đen dịu mắt, sao lấp lánh, sao băng, tuyết, người tuyết, cây thông và ông già Noel bay qua mỗi khi Claude trả lời xong.",
+  "types": "./types/index.d.ts"
+}
